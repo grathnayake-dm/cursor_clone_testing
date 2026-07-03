@@ -1,0 +1,4 @@
+2023-10-25 10:00:00 INFO  Starting application...
+2023-10-25 10:01:23 DEBUG Loading configuration files.
+2023-10-25 10:02:15 ERROR Connection timeout to database 'users_db' at 192.168.1.50
+2023-10-25 10:02:16 FATAL Application crashed due to unhandled database exception.
